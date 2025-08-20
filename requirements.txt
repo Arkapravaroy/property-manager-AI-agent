@@ -1,0 +1,48 @@
+# Telegram Bot Framework
+python-telegram-bot    
+#==21.0.1
+
+# AI and Machine Learning
+openai  
+#==1.35.13
+
+# Vector Database
+weaviate-client
+#==4.6.4
+
+# Data Processing
+pandas
+#==2.2.2
+
+# Environment Variables
+python-dotenv
+#==1.0.1
+
+# Google Services
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+
+# Email and SMTP
+secure-smtplib
+
+# HTTP Requests
+requests
+
+# Date and Time Utilities
+python-dateutil
+
+# JSON Processing
+jsonschema
+
+# Regular Expressions (built-in, but listing for clarity)
+# re - built-in module
+
+# Logging (built-in)
+# logging - built-in module
+
+# Async Support
+asyncio-mqtt
+
+# Type Hints
+typing-extensions
